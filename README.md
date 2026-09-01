@@ -1,4 +1,4 @@
-# SupplyShield — Real Multi-Agent Supply-Chain Recovery
+# SupplyShield — Real Multi-Agent SupplyChain Recovery 
 
 SupplyShield is an enterprise supply-chain disruption control center built around:
 
